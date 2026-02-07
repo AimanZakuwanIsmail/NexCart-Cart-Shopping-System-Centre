@@ -1,61 +1,43 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# NexCart — IoT Smart Shopping System 🛒
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <svg width="250" height="60" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a73e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2ecc71;stop-opacity:1" />
+    </linearGradient>
+   </defs>
+   <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="url(#grad1)" dominant-baseline="middle" text-anchor="middle">NexCart</text>
+  </svg>
 </p>
 
-## About Laravel
+<p align="center">
+  <strong>Intelligent Retail • Real-Time Pricing • NFC Technology</strong>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📖 The Project
+**NexCart** addresses a common retail pain point: outdated shelf prices and the lack of instant product information. This **IoT Project** modernizes the physical shopping cart by embedding smart technology directly into the shopping experience.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+By leveraging **NFC (Near Field Communication)**, customers can simply tap products to verify prices instantly. On the backend, store managers have full control through a **Cloud Server**, allowing them to push price changes or promotions to all carts in real-time without changing a single physical tag.
 
-## Learning Laravel
+## ✨ Key Features
+* **Smart Scanning:** Customers scan items using built-in NFC readers on the cart for immediate price verification.
+* **Real-Time Cloud Sync:** Prices are fetched from a central cloud database, ensuring 100% accuracy.
+* **Dynamic Pricing:** Managers can update product costs instantly across the entire store via a web dashboard.
+* **Cost Efficiency:** Eliminates the need for manual paper price tag updates.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🛠️ Tech Stack
+* **Hardware:** IoT Microcontroller (ESP32/Arduino), NFC/RFID Modules.
+* **Connectivity:** Wi-Fi / MQTT for real-time server communication.
+* **Backend:** Cloud Database (Firebase/MySQL) for product management.
+* **Frontend:** Web Dashboard for store managers.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 👨‍💻 Developer
+* **Aiman Zakuwan** – Intelligent Systems Engineering Student
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development/)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+*Bridging the gap between physical retail and digital efficiency.*
